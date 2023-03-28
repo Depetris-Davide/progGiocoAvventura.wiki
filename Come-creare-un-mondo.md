@@ -1,0 +1,1 @@
+Scarica l'editor: [https://github.com/Ricaldone-Gabriel/progEditorMondo/releases](https://github.com/Ricaldone-Gabriel/progEditorMondo/releases)
