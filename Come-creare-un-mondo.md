@@ -3,14 +3,14 @@ Scarica l'editor: [https://github.com/Ricaldone-Gabriel/progEditorMondo/releases
 Una volta scaricato, aperto l'editor e creato il primo mondo, bisogna rinominarlo seguendo questo schema:
 
 
-mondo0-0      mondo0-7
-|             |
-# # # # # # # #
-# # # # # # # #
-# # # # # # # #
-# # # # # # # #
-|             |
-mondo3-0      mondo3-7
+`mondo0-0      mondo0-7`
+`|             |`
+`# # # # # # # #`
+`# # # # # # # #`
+`# # # # # # # #`
+`# # # # # # # #`
+`|             |`
+`mondo3-0      mondo3-7`
 
 Lo stesso concetto vale per il file "nemico".
 
